@@ -1,0 +1,57 @@
+/**
+ * KodNest Premium Build System — Base Styles
+ */
+
+@import "./tokens.css";
+
+/* Google Fonts (serif + clean sans) */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-size-body);
+  line-height: var(--kn-line-height-body);
+  color: var(--kn-text);
+  background-color: var(--kn-bg);
+}
+
+/* Typography — Serif Headings */
+h1, h2, h3, .kn-heading {
+  font-family: var(--kn-font-serif);
+  font-weight: var(--kn-weight-medium);
+  line-height: var(--kn-line-height-heading);
+  letter-spacing: 0.02em;
+}
+
+h1 { font-size: var(--kn-size-h1); }
+h2 { font-size: var(--kn-size-h2); }
+h3 { font-size: var(--kn-size-h3); }
+
+/* Body text blocks — max width for readability */
+p, .kn-text-block {
+  max-width: var(--kn-text-max-width);
+  margin: 0 0 var(--kn-space-sm);
+}
+
+p:last-child, .kn-text-block > *:last-child {
+  margin-bottom: 0;
+}
+
+/* Muted text */
+.kn-text-muted {
+  color: var(--kn-text-muted);
+  font-size: var(--kn-size-small);
+}

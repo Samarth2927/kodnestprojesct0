@@ -1,0 +1,175 @@
+/**
+ * KodNest Premium Build System — Components
+ */
+
+@import "./tokens.css";
+
+/* ─── Buttons ─── */
+.kn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--kn-space-xs);
+  padding: var(--kn-space-xs) var(--kn-space-sm);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-size-body);
+  font-weight: var(--kn-weight-medium);
+  line-height: 1.4;
+  border: var(--kn-border-width) solid transparent;
+  border-radius: var(--kn-radius);
+  cursor: pointer;
+  transition: opacity var(--kn-transition), border-color var(--kn-transition),
+    background-color var(--kn-transition);
+}
+
+.kn-btn:hover {
+  opacity: 0.9;
+}
+
+.kn-btn:focus-visible {
+  outline: 2px solid var(--kn-border-focus);
+  outline-offset: 2px;
+}
+
+.kn-btn-primary {
+  background-color: var(--kn-accent);
+  color: white;
+  border-color: var(--kn-accent);
+}
+
+.kn-btn-secondary {
+  background-color: transparent;
+  color: var(--kn-text);
+  border-color: var(--kn-border);
+}
+
+.kn-btn-secondary:hover {
+  border-color: var(--kn-text-muted);
+}
+
+/* ─── Inputs ─── */
+.kn-input,
+.kn-textarea {
+  width: 100%;
+  padding: var(--kn-space-xs) var(--kn-space-sm);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-size-body);
+  color: var(--kn-text);
+  background-color: white;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  transition: border-color var(--kn-transition), box-shadow var(--kn-transition);
+}
+
+.kn-input::placeholder,
+.kn-textarea::placeholder {
+  color: var(--kn-text-muted);
+}
+
+.kn-input:focus,
+.kn-textarea:focus {
+  outline: none;
+  border-color: var(--kn-border-focus);
+  box-shadow: 0 0 0 2px rgba(139, 0, 0, 0.12);
+}
+
+.kn-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ─── Cards ─── */
+.kn-card {
+  padding: var(--kn-space-md);
+  background-color: white;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  transition: border-color var(--kn-transition);
+}
+
+.kn-card:hover {
+  border-color: rgba(17, 17, 17, 0.2);
+}
+
+/* ─── Badge / Status ─── */
+.kn-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px var(--kn-space-xs);
+  font-size: var(--kn-size-small);
+  font-weight: var(--kn-weight-medium);
+  border-radius: var(--kn-radius);
+  border: var(--kn-border-width) solid var(--kn-border);
+  background-color: white;
+  color: var(--kn-text);
+}
+
+.kn-badge-success {
+  border-color: var(--kn-success);
+  color: var(--kn-success);
+}
+
+.kn-badge-warning {
+  border-color: var(--kn-warning);
+  color: var(--kn-warning);
+}
+
+/* ─── Checkbox (Proof Footer) ─── */
+.kn-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: var(--kn-space-xs);
+  font-size: var(--kn-size-small);
+  color: var(--kn-text);
+}
+
+.kn-checkbox-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--kn-accent);
+  cursor: pointer;
+}
+
+/* ─── Copyable Prompt Box ─── */
+.kn-prompt-box {
+  padding: var(--kn-space-sm);
+  font-family: "SF Mono", "Consolas", monospace;
+  font-size: var(--kn-size-small);
+  background-color: rgba(17, 17, 17, 0.04);
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  color: var(--kn-text);
+  word-break: break-all;
+}
+
+/* ─── Error State ─── */
+.kn-error {
+  padding: var(--kn-space-sm);
+  border: var(--kn-border-width) solid var(--kn-accent);
+  border-radius: var(--kn-radius);
+  background-color: rgba(139, 0, 0, 0.04);
+  color: var(--kn-text);
+  font-size: var(--kn-size-small);
+}
+
+.kn-error-title {
+  font-weight: var(--kn-weight-semibold);
+  margin-bottom: var(--kn-space-xs);
+}
+
+/* ─── Empty State ─── */
+.kn-empty {
+  padding: var(--kn-space-lg);
+  text-align: center;
+  color: var(--kn-text-muted);
+  border: var(--kn-border-width) dashed var(--kn-border);
+  border-radius: var(--kn-radius);
+  background-color: rgba(17, 17, 17, 0.02);
+}
+
+.kn-empty-title {
+  font-weight: var(--kn-weight-medium);
+  color: var(--kn-text);
+  margin-bottom: var(--kn-space-xs);
+}

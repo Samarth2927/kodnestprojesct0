@@ -1,0 +1,52 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * Calm, Intentional, Coherent, Confident
+ */
+
+:root {
+  /* ─── Color System (4 colors max) ─── */
+  --kn-bg: #F7F6F3;
+  --kn-text: #111111;
+  --kn-accent: #8B0000;
+  --kn-success: #4A5D4A;
+  --kn-warning: #8B7A3C;
+
+  /* Semantic variants */
+  --kn-text-muted: rgba(17, 17, 17, 0.7);
+  --kn-border: rgba(17, 17, 17, 0.12);
+  --kn-border-focus: #8B0000;
+
+  /* ─── Typography ─── */
+  --kn-font-serif: "Cormorant Garamond", "Georgia", serif;
+  --kn-font-sans: "DM Sans", "Segoe UI", system-ui, sans-serif;
+
+  --kn-size-h1: 2.5rem;
+  --kn-size-h2: 2rem;
+  --kn-size-h3: 1.5rem;
+  --kn-size-body: 1rem;
+  --kn-size-small: 0.875rem;
+
+  --kn-line-height-heading: 1.2;
+  --kn-line-height-body: 1.65;
+  --kn-line-height-tight: 1.4;
+
+  --kn-weight-regular: 400;
+  --kn-weight-medium: 500;
+  --kn-weight-semibold: 600;
+
+  --kn-text-max-width: 720px;
+
+  /* ─── Spacing Scale (8, 16, 24, 40, 64) ─── */
+  --kn-space-xs: 8px;
+  --kn-space-sm: 16px;
+  --kn-space-md: 24px;
+  --kn-space-lg: 40px;
+  --kn-space-xl: 64px;
+
+  /* ─── Radius & Borders ─── */
+  --kn-radius: 4px;
+  --kn-border-width: 1px;
+
+  /* ─── Transitions ─── */
+  --kn-transition: 175ms ease-in-out;
+}
